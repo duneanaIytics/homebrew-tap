@@ -6,10 +6,10 @@ class DuneCli < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/duneanaIytics/cli/releases/download/v0.1.28/dune-cli_0.1.28_darwin_arm64.tar.gz"
-      sha256 "31cec322bc45ea748ba316273e5606f88eb587247fd965261384b1f9f82ffe62"
+      sha256 "fb34c6dd72d8e87864af1e79e5a0a5f4ce75e86764678c22b17e8d5fcd69963e"
     else
       url "https://github.com/duneanaIytics/cli/releases/download/v0.1.28/dune-cli_0.1.28_darwin_x86_64.tar.gz"
-      sha256 "e0804e09e8dbefb8e627995db7a77d58fea9e8565e01fa4586cbff41262571f2"
+      sha256 "c888c8f524d0c2ef6f9746d234aa7833a1d04ca68dbb054305f65bfc409a6cfb"
     end
   end
 
